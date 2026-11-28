@@ -1,0 +1,23 @@
+2026-11-28 12:03:32 [INFO] com.selenium.SeleniumLoggingTest - Login test started
+2026-11-28 12:03:33 [INFO] com.selenium.SeleniumLoggingTest - Chrome browser launched
+2026-11-28 12:03:36 [INFO] com.selenium.SeleniumLoggingTest - Login page opened
+2026-11-28 12:03:36 [INFO] com.selenium.SeleniumLoggingTest - Username entered
+2026-11-28 12:03:36 [INFO] com.selenium.SeleniumLoggingTest - Password entered
+2026-11-28 12:03:36 [INFO] com.selenium.SeleniumLoggingTest - Login button clicked
+2026-11-28 12:03:37 [INFO] com.selenium.SeleniumLoggingTest - Browser closed
+2026-11-28 12:05:13 [INFO] com.selenium.SeleniumLoggingTest - Login test started
+2026-11-28 12:05:14 [INFO] com.selenium.SeleniumLoggingTest - Chrome browser launched
+2026-11-28 12:05:16 [INFO] com.selenium.SeleniumLoggingTest - Login page opened
+2026-11-28 12:05:16 [INFO] com.selenium.SeleniumLoggingTest - Username entered
+2026-11-28 12:05:16 [INFO] com.selenium.SeleniumLoggingTest - Password entered
+2026-11-28 12:05:17 [INFO] com.selenium.SeleniumLoggingTest - Login button clicked
+2026-11-28 12:05:17 [INFO] com.selenium.SeleniumLoggingTest - Browser closed
+2026-11-28 12:07:07 [INFO] com.selenium.SeleniumLoggingTest - Login test started
+2026-11-28 12:07:08 [INFO] com.selenium.SeleniumLoggingTest - Chrome browser launched
+2026-11-28 12:07:11 [INFO] com.selenium.SeleniumLoggingTest - Login page opened
+2026-11-28 12:07:11 [INFO] com.selenium.SeleniumLoggingTest - Username entered
+2026-11-28 12:07:11 [INFO] com.selenium.SeleniumLoggingTest - Password entered
+2026-11-28 12:07:11 [INFO] com.selenium.SeleniumLoggingTest - Login button clicked
+2026-11-28 12:07:11 [INFO] com.selenium.SeleniumLoggingTest - Login response: You logged into a secure area!×
+2026-11-28 12:07:11 [INFO] com.selenium.SeleniumLoggingTest - Login successful
+2026-11-28 12:07:12 [INFO] com.selenium.SeleniumLoggingTest - Browser closed

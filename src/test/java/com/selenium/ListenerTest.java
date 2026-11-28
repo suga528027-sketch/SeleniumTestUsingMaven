@@ -16,10 +16,10 @@ public class ListenerTest {
     @Test(priority = 2)
     public void dashboardTest() {
         System.out.println("Executing Dashboard Test");
-        Assert.assertTrue(true);
+        Assert.assertTrue(false, "Intentional failure for testing listener");
     }
 
-    @Test(priority = 3)
+    @Test(priority = 3, dependsOnMethods = { "dashboardTest"})
     public void profileTest() {
         System.out.println("Executing Profile Test");
         Assert.assertTrue(true);

@@ -2,22 +2,18 @@
 
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 
-<suite name="Suite"  >
+<suite name="SeleniumLoggingSuite">
 
-    <test name="ChromeTest">
-        <parameter name="browser" value="chrome"/>
+    <listeners>
+        <listener class-name="com.selenium.MyTestListener"/>
+    </listeners>
 
-        <classes>
-            <class name="com.selenium.ParallelBrowserTest"/>
-        </classes>
-    </test>
-
-    <test name="EdgeTest">
-        <parameter name="browser" value="edge"/>
+    <test name="ListenersTest">
 
         <classes>
-            <class name="com.selenium.ParallelBrowserTest"/>
+            <class name="com.selenium.ListenerTest"/>
         </classes>
+
     </test>
 
 </suite>

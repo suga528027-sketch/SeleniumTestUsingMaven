@@ -3,7 +3,8 @@ package com.selenium;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 
-public class MyTestListener implements ITestListener {
+public class MyTestListener implements ITestListener 
+{
 
     @Override
     public void onTestStart(ITestResult result) {
