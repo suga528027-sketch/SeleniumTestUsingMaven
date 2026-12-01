@@ -16,10 +16,11 @@ public class AppTest {
         driver.manage().window().maximize();
     }
 
-    @Test
-    public void verifyExampleTitle() {
+    @Test(invocationCount = 5)
+    public void verifyExampleTitle() throws InterruptedException {
         driver.get("https://example.com");
         Assert.assertTrue(driver.getTitle().contains("Example"));
+        Thread.sleep(3000);
     }
 
     @AfterMethod
