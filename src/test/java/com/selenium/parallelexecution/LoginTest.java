@@ -1,5 +1,4 @@
-
-package com.selenium;
+package com.selenium.parallelexecution;
 
 import org.testng.annotations.Test;
 

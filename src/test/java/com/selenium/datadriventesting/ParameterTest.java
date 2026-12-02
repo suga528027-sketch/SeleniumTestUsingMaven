@@ -1,4 +1,4 @@
-package com.selenium;
+package com.selenium.datadriventesting;
 
 import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
