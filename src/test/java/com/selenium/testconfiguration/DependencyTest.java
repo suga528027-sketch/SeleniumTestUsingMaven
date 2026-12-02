@@ -1,4 +1,4 @@
-package com.selenium;
+package com.selenium.testconfiguration;
 
 import org.testng.annotations.Test;
 

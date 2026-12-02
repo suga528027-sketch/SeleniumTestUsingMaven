@@ -1,5 +1,5 @@
 
-package com.selenium;
+package com.selenium.reporting;
 
 import org.testng.Assert;
 import org.testng.annotations.Test;

@@ -2,16 +2,16 @@
 
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 
-<suite name="SeleniumLoggingSuite">
+<suite name="ListenersSuite">
 
     <listeners>
-        <listener class-name="com.selenium.MyTestListener"/>
+        <listener class-name="com.selenium.listeners.MyTestListener"/>
     </listeners>
 
     <test name="ListenersTest">
 
         <classes>
-            <class name="com.selenium.ListenerTest"/>
+            <class name="com.selenium.listeners.ListenerTest"/>
         </classes>
 
     </test>

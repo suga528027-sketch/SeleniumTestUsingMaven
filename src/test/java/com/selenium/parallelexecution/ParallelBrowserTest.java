@@ -1,5 +1,5 @@
 
-package com.selenium;
+package com.selenium.parallelexecution;
 
 import java.time.Duration;
 

@@ -1,4 +1,4 @@
-package com.selenium;
+package com.selenium.listeners;
 
 import org.testng.ITestListener;
 import org.testng.ITestResult;

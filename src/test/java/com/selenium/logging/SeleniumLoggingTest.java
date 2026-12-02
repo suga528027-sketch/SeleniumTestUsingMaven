@@ -1,5 +1,5 @@
 
-package com.selenium;
+package com.selenium.logging;
 
 import java.time.Duration;
 
